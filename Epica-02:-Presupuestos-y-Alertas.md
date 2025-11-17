@@ -1,5 +1,3 @@
-# Épica 04: Presupuestos y Alertas
-
 ## Información General
 
 **Identificador:** E04-PRESUPUESTOS-ALERTAS  
