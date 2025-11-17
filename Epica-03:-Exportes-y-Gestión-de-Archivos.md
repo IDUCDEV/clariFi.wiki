@@ -1,5 +1,3 @@
-# Épica 06: Exportes y Gestión de Archivos
-
 ## Información General
 
 **Identificador:** E06-EXPORTES-ARCHIVOS  
