@@ -1,5 +1,3 @@
-# Épica 01: Onboarding y Autenticación
-
 ## Información General
 
 **Identificador:** E01-ONBOARDING-AUTH  
